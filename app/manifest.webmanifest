@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "노래패 햇살 창립 40주년",
+  "short_name": "햇살 40주년",
+  "description": "우리 함께 노래해요 · 청중 참여형 디지털 공연 팜플렛",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#183c2b",
+  "theme_color": "#244c38",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
